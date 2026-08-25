@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deekshith S D | 4th Year Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Deekshith S D - 4th Year Information Science & Engineering Student & Data Analyst skilled in SQL, Python, Power BI, and Excel." />
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark-theme">
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-accent">&lt;</span>Deekshith<span class="logo-accent">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a>
+        <a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a>
+        <a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+        <a href="#projects" class="nav-link"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+        <a href="#achievements" class="nav-link"><i class="fa-solid fa-trophy"></i> Achievements</a>
+        <a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-sun icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </button>
+        <button id="mobile-toggle" class="mobile-toggle-btn" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: Left text, Right photo -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <!-- LEFT SIDE: Text, Bio, Badges, CTAs -->
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="pulse-dot"></span> 4th Year Student | Open to Data Analyst Roles
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Deekshith S D</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            4th Year Information Science & Engineering Student | Data Analyst
+          </h2>
+          <p class="hero-description">
+            Proactive <strong>4th-year Information Science student</strong> at Sri Krishna Institute of Technology with a strong foundation in data analytics and database management. Proficient in transforming raw data into actionable insights using <strong class="highlight">SQL</strong>, <strong class="highlight">Python</strong>, <strong class="highlight">Power BI</strong>, and <strong class="highlight">Excel</strong>.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-chart-line"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </a>
+            <a href="https://github.com/DeekshithSD01" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/deekshith-sd-5a8153284" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+          </div>
+
+          <div class="hero-quick-stats">
+            <div class="stat-card">
+              <span class="stat-number">4th Yr</span>
+              <span class="stat-label">B.E (ISE) Student</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">2027</span>
+              <span class="stat-label">Graduation Year</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">GitHub Repos</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Core Tech Tools</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE: Photo Frame & Interactive Card -->
+        <div class="hero-photo-wrapper">
+          <div class="photo-card-container">
+            <div class="photo-glow-effect"></div>
+            <div class="photo-frame">
+              <img id="profile-img" src="assets/profile.jpg?v=2" alt="Deekshith S D - 4th Year Data Analyst Student" />
+              <div class="photo-overlay">
+                <label for="photo-upload" class="change-photo-btn" title="Click to upload your custom photo">
+                  <i class="fa-solid fa-camera"></i> Change Photo
+                </label>
+                <input type="file" id="photo-upload" accept="image/*" style="display: none;" />
+              </div>
+            </div>
+            <!-- Floating Tech Badges -->
+            <div class="floating-badge badge-top-left">
+              <i class="fa-solid fa-database text-blue"></i> SQL & Databases
+            </div>
+            <div class="floating-badge badge-bottom-right">
+              <i class="fa-brands fa-python text-yellow"></i> Python Data Science
+            </div>
+            <div class="floating-badge badge-top-right">
+              <i class="fa-solid fa-chart-pie text-emerald"></i> Power BI & Excel
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">BACKGROUND</span>
+          <h2 class="section-title">Profile Summary</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="about-card glass-panel">
+          <div class="about-icon-box">
+            <i class="fa-solid fa-user-astronaut"></i>
+          </div>
+          <div class="about-text">
+            <p>
+              I am a proactive <strong>4th-year Information Science & Engineering student</strong> at Sri Krishna Institute of Technology, Bengaluru (Expected Graduation: July 2027), with a strong foundation in data analytics and database management. 
+            </p>
+            <p>
+              Proficient in using <strong>SQL, Python, Power BI, and Excel</strong> to analyze datasets, discover hidden trends, and solve technical problems. Adaptable, creative, and eager to contribute to data-driven decision-making in an entry-level Data Analyst role.
+            </p>
+
+            <div class="key-highlights-grid">
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle text-emerald"></i>
+                <span>4th Year ISE Undergraduate</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle text-emerald"></i>
+                <span>Data-driven problem solving</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle text-emerald"></i>
+                <span>Database management & querying</span>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-check-circle text-emerald"></i>
+                <span>Interactive dashboards & reporting</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">CAPABILITIES</span>
+          <h2 class="section-title">Skills & Proficiencies</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Technical Skills -->
+          <div class="skills-column glass-panel">
+            <div class="column-header">
+              <i class="fa-solid fa-laptop-code text-cyan"></i>
+              <h3>Technical Skills</h3>
+            </div>
+            
+            <div class="skill-bars">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-database text-cyan"></i> SQL</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-brands fa-python text-yellow"></i> Python</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-chart-column text-emerald"></i> Power BI</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name"><i class="fa-solid fa-file-excel text-green"></i> Excel</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 88%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skills-column glass-panel">
+            <div class="column-header">
+              <i class="fa-solid fa-brain text-emerald"></i>
+              <h3>Soft Skills</h3>
+            </div>
+
+            <div class="soft-skills-grid">
+              <div class="soft-skill-card">
+                <div class="soft-icon">
+                  <i class="fa-solid fa-comments"></i>
+                </div>
+                <h4>Communication</h4>
+                <p>Articulating data insights clearly to stakeholders and technical teams.</p>
+              </div>
+
+              <div class="soft-skill-card">
+                <div class="soft-icon">
+                  <i class="fa-solid fa-puzzle-piece"></i>
+                </div>
+                <h4>Problem Solving</h4>
+                <p>Analytical thinking to break down complex queries and system bottlenecks.</p>
+              </div>
+
+              <div class="soft-skill-card">
+                <div class="soft-icon">
+                  <i class="fa-solid fa-people-group"></i>
+                </div>
+                <h4>Team Work</h4>
+                <p>Collaborative mindset demonstrated in academic & group achievements.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">ACADEMICS</span>
+          <h2 class="section-title">Education Journey</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item left">
+            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-content glass-panel">
+              <span class="timeline-date">Current: 4th Year (Expected July 2027)</span>
+              <h3>Sri Krishna Institute of Technology</h3>
+              <h4 class="text-cyan">B.E in Information Science & Engineering</h4>
+              <p><i class="fa-solid fa-location-dot"></i> Bengaluru</p>
+              <span class="badge">4th Year (Final Year) Undergraduate Student</span>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item right">
+            <div class="timeline-dot"><i class="fa-solid fa-book-open"></i></div>
+            <div class="timeline-content glass-panel">
+              <span class="timeline-date">March 2023</span>
+              <h3>Nisarga Pre-University College</h3>
+              <h4 class="text-cyan">PCMB (PUC)</h4>
+              <p><i class="fa-solid fa-location-dot"></i> Bengaluru</p>
+              <div class="score-badge">
+                <i class="fa-solid fa-star"></i> Grade/Score: <strong>74%</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item left">
+            <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+            <div class="timeline-content glass-panel">
+              <span class="timeline-date">July 2021</span>
+              <h3>Kiran High School</h3>
+              <h4 class="text-cyan">10th (SSLC)</h4>
+              <p><i class="fa-solid fa-location-dot"></i> Bengaluru</p>
+              <div class="score-badge">
+                <i class="fa-solid fa-star"></i> Grade/Score: <strong>75.84%</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS & REPOSITORIES SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">PORTFOLIO & REPOSITORIES</span>
+          <h2 class="section-title">Projects & Repositories</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: HR Analytics Dashboard -->
+          <div class="project-card glass-panel">
+            <div class="project-banner project-banner-analytics">
+              <div class="project-type-tag"><i class="fa-solid fa-chart-line"></i> Data Analytics</div>
+              <i class="fa-solid fa-users-gear project-bg-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-date"><i class="fa-brands fa-github"></i> GitHub Repository</div>
+              <h3>HR Analytics Dashboard</h3>
+              <p>
+                A comprehensive data analytics project analyzing employee performance, retention rates, attrition factors, and workforce distribution to optimize HR decision-making.
+              </p>
+              
+              <ul class="project-features">
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Workforce Attrition & Retention Metrics</li>
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Interactive Data Visualizations</li>
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Key Performance Indicator (KPI) Tracking</li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">Power BI / Excel</span>
+                <span class="tech-tag">Data Cleaning</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/DeekshithSD01/HR-Analytics-Dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-brands fa-github"></i> View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Sales Performance Dashboard -->
+          <div class="project-card glass-panel">
+            <div class="project-banner project-banner-sales">
+              <div class="project-type-tag"><i class="fa-solid fa-chart-pie"></i> Business Intelligence</div>
+              <i class="fa-solid fa-chart-area project-bg-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-date"><i class="fa-brands fa-github"></i> GitHub Repository</div>
+              <h3>Sales Performance Dashboard</h3>
+              <p>
+                Interactive data analytics notebook & dashboard evaluating monthly revenue trends, product category sales, regional performance, and profit margins.
+              </p>
+              
+              <ul class="project-features">
+                <li><i class="fa-solid fa-circle-check text-emerald"></i> Revenue & Growth Trend Analysis</li>
+                <li><i class="fa-solid fa-circle-check text-emerald"></i> Category & Regional Breakdown</li>
+                <li><i class="fa-solid fa-circle-check text-emerald"></i> Data Exploratory Notebooks</li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Jupyter Notebook</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">SQL Queries</span>
+                <span class="tech-tag">Data Analytics</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/DeekshithSD01/Sales-Performance-Dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-brands fa-github"></i> View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: AI Agent -->
+          <div class="project-card glass-panel">
+            <div class="project-banner project-banner-ai">
+              <div class="project-type-tag"><i class="fa-solid fa-robot"></i> Artificial Intelligence</div>
+              <i class="fa-solid fa-brain project-bg-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-date"><i class="fa-brands fa-github"></i> GitHub Repository</div>
+              <h3>AI Agent Framework</h3>
+              <p>
+                Autonomous AI agent workflow implementation leveraging intelligent prompts, task automation, and generative AI fundamentals to execute automated tasks.
+              </p>
+              
+              <ul class="project-features">
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Autonomous Task Automation</li>
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Prompt & Workflow Optimization</li>
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Generative AI Logic Integration</li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Generative AI</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">LLM Workflows</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/DeekshithSD01/ai-agent" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-brands fa-github"></i> View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: ZENMEAT -->
+          <div class="project-card glass-panel">
+            <div class="project-banner project-banner-meat">
+              <div class="project-type-tag"><i class="fa-solid fa-store"></i> Mini Project</div>
+              <i class="fa-solid fa-drumstick-bite project-bg-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-date"><i class="fa-regular fa-calendar-alt"></i> Aug 2025 – Dec 2025</div>
+              <h3>ZENMEAT <span class="sub-text">(Local Meat Ordering Web-App)</span></h3>
+              <p>
+                A web-app designed to connect local meat vendors directly with customers, enabling effortless online ordering with real-time availability and dynamic pricing.
+              </p>
+              
+              <ul class="project-features">
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Customer & Vendor Dual Modules</li>
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Real-Time Inventory & Price Updates</li>
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Empowers Local Meat Businesses</li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">HTML/CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">SQL Database</span>
+                <span class="tech-tag">Web Analytics</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Study Tracking System with Live Widget -->
+          <div class="project-card glass-panel">
+            <div class="project-banner project-banner-study">
+              <div class="project-type-tag"><i class="fa-solid fa-code"></i> FullStack Development</div>
+              <i class="fa-solid fa-clock project-bg-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-date"><i class="fa-regular fa-calendar-alt"></i> Productivity Web-App</div>
+              <h3>Study Tracking System <span class="sub-text">(Pomodoro Technique)</span></h3>
+              <p>
+                An interactive web app that helps students apply the Pomodoro focus technique to maintain study consistency, prevent burnout, and track progress effortlessly.
+              </p>
+              
+              <ul class="project-features">
+                <li><i class="fa-solid fa-circle-check text-emerald"></i> Structured Focus & Short/Long Break cycles</li>
+                <li><i class="fa-solid fa-circle-check text-emerald"></i> Habit Consistency & Time Analytics</li>
+                <li><i class="fa-solid fa-circle-check text-emerald"></i> Live Interactive Pomodoro Timer (Below)</li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">FullStack Web</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">UI/UX Design</span>
+                <span class="tech-tag">Database</span>
+              </div>
+            </div>
+
+            <!-- Embedded Interactive Pomodoro Widget -->
+            <div class="pomodoro-widget-container">
+              <div class="pomo-header">
+                <span><i class="fa-solid fa-stopwatch text-yellow"></i> Live Demo: Pomodoro Timer</span>
+                <span id="pomo-mode-badge" class="mode-badge">Focus Time</span>
+              </div>
+              <div class="pomo-display" id="pomo-timer">25:00</div>
+              <div class="pomo-controls">
+                <button id="pomo-start" class="btn btn-sm btn-primary"><i class="fa-solid fa-play"></i> Start</button>
+                <button id="pomo-pause" class="btn btn-sm btn-secondary" disabled><i class="fa-solid fa-pause"></i> Pause</button>
+                <button id="pomo-reset" class="btn btn-sm btn-outline"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: Core Java -->
+          <div class="project-card glass-panel">
+            <div class="project-banner project-banner-java">
+              <div class="project-type-tag"><i class="fa-brands fa-java"></i> Java Programming</div>
+              <i class="fa-brands fa-java project-bg-icon"></i>
+            </div>
+            <div class="project-body">
+              <div class="project-date"><i class="fa-brands fa-github"></i> GitHub Repository</div>
+              <h3>C2TC Core Java Development</h3>
+              <p>
+                Repository containing Object-Oriented Programming (OOP) implementations, data structures, exception handling, and core Java algorithms.
+              </p>
+              
+              <ul class="project-features">
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Object-Oriented Design Patterns</li>
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Data Structures & Algorithm Logic</li>
+                <li><i class="fa-solid fa-circle-check text-cyan"></i> Modular Clean Java Architecture</li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">OOPs</span>
+                <span class="tech-tag">Data Structures</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/DeekshithSD01/C2TC_COREJAVA" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-brands fa-github"></i> View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & CERTIFICATES SECTION -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">HONORS & CREDENTIALS</span>
+          <h2 class="section-title">Achievements & Certifications</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Yuvan Fest Award Card -->
+          <div class="achievement-card highlight-card glass-panel">
+            <div class="trophy-badge">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+            <div class="achievement-details">
+              <span class="award-tag">1st Place Winner</span>
+              <h3>Group Dance Competition @ Yuvan Fest</h3>
+              <p>
+                Successfully won first place in Group Dance at Yuvan Fest, showcasing strong teamwork, creativity, performance synchronization, and dedication in a highly competitive environment.
+              </p>
+            </div>
+          </div>
+
+          <!-- Certificate 1: MongoDB -->
+          <div class="certificate-card glass-panel">
+            <div class="cert-icon">
+              <i class="fa-solid fa-leaf text-emerald"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Introduction to MongoDB</h3>
+              <p>NoSQL Database Foundations, Aggregations & Query Optimization</p>
+              <span class="cert-badge"><i class="fa-solid fa-certificate"></i> Verified Certificate</span>
+            </div>
+          </div>
+
+          <!-- Certificate 2: Generative AI -->
+          <div class="certificate-card glass-panel">
+            <div class="cert-icon">
+              <i class="fa-solid fa-microchip text-cyan"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Generative AI Fundamental</h3>
+              <p>Core AI concepts, Prompt Engineering & LLM Application workflows</p>
+              <span class="cert-badge"><i class="fa-solid fa-certificate"></i> Verified Certificate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Left Info Cards -->
+          <div class="contact-info-column">
+            <div class="info-card glass-panel">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-details">
+                <h4>Email Me</h4>
+                <a href="mailto:deekshithsd18@gmail.com">deekshithsd18@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="info-card glass-panel">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-details">
+                <h4>Call / WhatsApp</h4>
+                <a href="tel:+9172042053285">+91 72042 053285</a>
+              </div>
+            </div>
+
+            <div class="info-card glass-panel">
+              <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+              <div class="info-details">
+                <h4>GitHub Profile</h4>
+                <a href="https://github.com/DeekshithSD01" target="_blank" rel="noopener noreferrer">
+                  github.com/DeekshithSD01
+                </a>
+              </div>
+            </div>
+
+            <div class="info-card glass-panel">
+              <div class="info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="info-details">
+                <h4>LinkedIn Profile</h4>
+                <a href="https://www.linkedin.com/in/deekshith-sd-5a8153284" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/deekshith-sd-5a8153284
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Contact Form -->
+          <div class="contact-form-column glass-panel">
+            <h3>Send a Message</h3>
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" required placeholder="John Doe" />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" required placeholder="john@example.com" />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" required placeholder="Data Analyst Opportunity / Inquiry" />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" required placeholder="Hi Deekshith, I came across your portfolio..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+              <div id="form-status" class="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="logo-accent">&lt;</span>Deekshith S D<span class="logo-accent">/&gt;</span>
+        </a>
+        <p>4th Year Student | Data Analyst | Information Science & Engineering</p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="mailto:deekshithsd18@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+9172042053285" title="Phone"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://github.com/DeekshithSD01" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/deekshith-sd-5a8153284" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Deekshith S D. Built with modern HTML5, CSS3, & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
